@@ -1,0 +1,801 @@
+{
+  "products": [
+    {
+      "id": 2,
+      "name": "Fomo For One",
+      "description": "Single portion meal",
+      "category": "Chicken Meals",
+      "price": 36.9,
+      "quantity": 38,
+      "img": "/uploads/sample2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Hungry Lion Mix",
+      "description": "Burger + chicken",
+      "category": "Chicken Meals",
+      "price": 42.9,
+      "quantity": 13,
+      "img": "/uploads/sample3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "hhh",
+      "description": "hjl",
+      "category": "y",
+      "price": 54,
+      "quantity": 7,
+      "img": "/uploads/sample1.jpg"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "createdAt": "2025-09-13T20:29:26.966Z",
+      "productId": 1,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 2,
+      "createdAt": "2025-09-13T20:30:10.131Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "createdAt": "2025-09-13T20:30:10.143Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "createdAt": "2025-09-13T20:30:10.525Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "createdAt": "2025-09-13T20:30:10.528Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "createdAt": "2025-09-13T20:30:10.937Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "createdAt": "2025-09-13T20:30:11.575Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "createdAt": "2025-09-13T20:30:11.586Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 9,
+      "createdAt": "2025-09-13T20:30:39.536Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "createdAt": "2025-09-13T20:30:39.551Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "createdAt": "2025-09-13T20:35:25.509Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 12,
+      "createdAt": "2025-09-13T20:35:25.517Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "createdAt": "2025-09-13T20:35:25.866Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 14,
+      "createdAt": "2025-09-13T20:35:25.873Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 15,
+      "createdAt": "2025-09-13T20:35:26.242Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 16,
+      "createdAt": "2025-09-13T20:35:26.248Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "createdAt": "2025-09-13T20:35:26.606Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "createdAt": "2025-09-13T20:35:26.613Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "createdAt": "2025-09-13T20:35:26.990Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 20,
+      "createdAt": "2025-09-13T20:35:26.995Z",
+      "productId": 5,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 21,
+      "createdAt": "2025-09-13T20:35:28.131Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "createdAt": "2025-09-13T20:35:28.135Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 23,
+      "createdAt": "2025-09-13T20:35:29.252Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 24,
+      "createdAt": "2025-09-13T20:35:29.690Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 25,
+      "createdAt": "2025-09-13T20:35:29.696Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "createdAt": "2025-09-13T20:35:30.061Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "createdAt": "2025-09-13T20:35:30.069Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 28,
+      "createdAt": "2025-09-13T20:35:30.437Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "createdAt": "2025-09-13T20:35:30.441Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 30,
+      "createdAt": "2025-09-13T20:35:30.831Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 31,
+      "createdAt": "2025-09-13T20:35:30.835Z",
+      "productId": 4,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 32,
+      "createdAt": "2025-09-13T20:58:00.098Z",
+      "productId": 3,
+      "change": -2,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 33,
+      "createdAt": "2025-09-13T20:58:00.132Z",
+      "productId": 1,
+      "change": -3,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 34,
+      "createdAt": "2025-09-13T20:59:27.988Z",
+      "productId": 2,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 35,
+      "createdAt": "2025-09-13T20:59:28.010Z",
+      "productId": 3,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 36,
+      "createdAt": "2025-09-13T20:59:28.017Z",
+      "productId": 1,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 37,
+      "createdAt": "2025-09-13T20:59:28.022Z",
+      "productId": 5,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 38,
+      "createdAt": "2025-09-13T20:59:28.027Z",
+      "productId": 4,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 39,
+      "createdAt": "2025-09-13T21:05:07.688Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 40,
+      "createdAt": "2025-09-13T21:05:07.701Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 41,
+      "createdAt": "2025-09-13T21:05:08.042Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 42,
+      "createdAt": "2025-09-13T21:05:08.659Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 43,
+      "createdAt": "2025-09-13T21:05:08.663Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 44,
+      "createdAt": "2025-09-13T21:05:09.722Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 45,
+      "createdAt": "2025-09-13T21:05:09.728Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 46,
+      "createdAt": "2025-09-14T14:08:15.985Z",
+      "productId": 2,
+      "change": -4,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 47,
+      "createdAt": "2025-09-14T14:08:27.220Z",
+      "productId": 2,
+      "change": -4,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 48,
+      "createdAt": "2025-09-14T14:08:58.127Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 49,
+      "createdAt": "2025-09-14T14:09:09.554Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 50,
+      "createdAt": "2025-09-14T14:09:10.403Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 51,
+      "createdAt": "2025-09-14T14:09:11.177Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 52,
+      "createdAt": "2025-09-14T14:09:11.701Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 53,
+      "createdAt": "2025-09-14T14:09:12.037Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 54,
+      "createdAt": "2025-09-14T14:09:12.267Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 55,
+      "createdAt": "2025-09-14T14:09:12.547Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 56,
+      "createdAt": "2025-09-14T14:09:12.783Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 57,
+      "createdAt": "2025-09-14T14:09:13.034Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 58,
+      "createdAt": "2025-09-14T14:09:13.284Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 59,
+      "createdAt": "2025-09-14T14:09:13.514Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 60,
+      "createdAt": "2025-09-14T14:09:13.775Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 61,
+      "createdAt": "2025-09-14T14:09:14.037Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 62,
+      "createdAt": "2025-09-14T14:09:14.201Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 63,
+      "createdAt": "2025-09-14T14:09:14.363Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 64,
+      "createdAt": "2025-09-14T14:09:14.547Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 65,
+      "createdAt": "2025-09-14T14:09:14.775Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 66,
+      "createdAt": "2025-09-14T14:09:15.036Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 67,
+      "createdAt": "2025-09-14T14:09:17.096Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 68,
+      "createdAt": "2025-09-14T14:09:22.649Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 69,
+      "createdAt": "2025-09-14T14:09:28.571Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 70,
+      "createdAt": "2025-09-14T14:09:34.684Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 71,
+      "createdAt": "2025-09-14T14:09:40.654Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 72,
+      "createdAt": "2025-09-14T14:09:52.398Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 73,
+      "createdAt": "2025-09-14T14:10:04.184Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 74,
+      "createdAt": "2025-09-14T14:10:10.262Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 75,
+      "createdAt": "2025-09-14T14:10:17.439Z",
+      "productId": 1,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 76,
+      "createdAt": "2025-09-14T14:10:23.435Z",
+      "productId": 1,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 77,
+      "createdAt": "2025-09-14T14:10:29.279Z",
+      "productId": 1,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 78,
+      "createdAt": "2025-09-14T14:10:41.189Z",
+      "productId": 1,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 79,
+      "createdAt": "2025-09-14T14:10:47.117Z",
+      "productId": 1,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 80,
+      "createdAt": "2025-09-14T14:10:53.169Z",
+      "productId": 1,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 81,
+      "createdAt": "2025-09-14T14:11:00.542Z",
+      "productId": 1,
+      "change": -1,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 82,
+      "createdAt": "2025-09-14T14:11:24.708Z",
+      "productId": 3,
+      "change": -6,
+      "type": "sold",
+      "note": ""
+    },
+    {
+      "id": 83,
+      "createdAt": "2025-09-14T14:11:37.546Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 84,
+      "createdAt": "2025-09-14T14:11:37.823Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 85,
+      "createdAt": "2025-09-14T14:11:47.384Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 86,
+      "createdAt": "2025-09-14T14:11:47.611Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 87,
+      "createdAt": "2025-09-14T14:11:47.614Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 88,
+      "createdAt": "2025-09-14T14:11:47.618Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 89,
+      "createdAt": "2025-09-14T14:11:47.621Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 90,
+      "createdAt": "2025-09-14T14:11:47.625Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 91,
+      "createdAt": "2025-09-14T14:11:47.691Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 92,
+      "createdAt": "2025-09-14T14:11:47.695Z",
+      "productId": 2,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 93,
+      "createdAt": "2025-09-14T14:11:47.698Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 94,
+      "createdAt": "2025-09-14T14:11:47.702Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 95,
+      "createdAt": "2025-09-14T14:11:47.705Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    },
+    {
+      "id": 96,
+      "createdAt": "2025-09-14T14:11:47.709Z",
+      "productId": 3,
+      "change": 1,
+      "type": "restock",
+      "note": ""
+    }
+  ]
+}
